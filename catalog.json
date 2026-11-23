@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-23",
   "entries": [
     {
       "id": "gh:anthropics/skills",
@@ -5194,9 +5194,9 @@
         "game-design",
         "threejs"
       ],
-      "stars": 419,
+      "stars": 462,
       "added": "2026-11-12",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-11-23"
     },
     {
       "id": "gh:drost-ai/tinker-ai-skill",
@@ -5414,7 +5414,7 @@
       ],
       "stars": 136,
       "added": "2026-11-16",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-11-23"
     },
     {
       "id": "gh:sunghwan0112/spritecast",
@@ -5682,9 +5682,9 @@
         "marketing",
         "seo"
       ],
-      "stars": 709,
+      "stars": 811,
       "added": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-11-23"
     },
     {
       "id": "gh:erkamyaman/unslopovich",
@@ -5730,9 +5730,9 @@
         "llm-inference",
         "performance"
       ],
-      "stars": 1236,
+      "stars": 2092,
       "added": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-11-23"
     },
     {
       "id": "gh:diego3g/craft",
@@ -5746,9 +5746,9 @@
         "design",
         "ui"
       ],
-      "stars": 272,
+      "stars": 445,
       "added": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-11-23"
     },
     {
       "id": "gh:tthanh2k6/turbo-browser-mcp",
@@ -5762,9 +5762,9 @@
         "browser-automation",
         "playwright"
       ],
-      "stars": 132,
+      "stars": 145,
       "added": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-11-23"
     },
     {
       "id": "gh:agentes-chat/agentes-chat",
@@ -5826,9 +5826,9 @@
         "multi-account",
         "macos"
       ],
-      "stars": 148,
+      "stars": 354,
       "added": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-11-23"
     },
     {
       "id": "gh:jackulau/coding.sh",
@@ -5889,6 +5889,209 @@
       ],
       "added": "2026-11-19",
       "last_seen": "2026-11-19"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.329",
+      "category": "official",
+      "title": "Claude Code 2.1.329 發布",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.329",
+      "summary": "新增資料夾 hooks 來源信任警示、排程任務與 fork 顯示於 /tasks，並修復多項 Code Mode 與登出相關問題，適合持續追蹤 Claude Code CLI 版本更新的開發者。",
+      "source": "anthropic",
+      "tags": [
+        "claude-code",
+        "changelog",
+        "cli"
+      ],
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.330",
+      "category": "official",
+      "title": "Claude Code 2.1.330 發布",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.330",
+      "summary": "支援登入 Anthropic Enterprise Admin Console 管理的組織帳號、新增內建 easel 圖表 mod 與自架 runner 的 --start-dir 參數，適合企業與自架環境管理者。",
+      "source": "anthropic",
+      "tags": [
+        "claude-code",
+        "changelog",
+        "enterprise"
+      ],
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "category": "official",
+      "title": "Enterprise Frontier Safeguards 零資料保留功能進入 Beta",
+      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "summary": "Claude Enterprise 推出零資料保留 beta 功能，讓高度敏感資料的企業客戶可在不留存資料的前提下使用 Claude，適合受監管產業的企業用戶。",
+      "source": "anthropic",
+      "tags": [
+        "enterprise",
+        "security",
+        "compliance"
+      ],
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+      "category": "technique",
+      "title": "用「混沌迴圈」測試法強化 Claude Docs 上線品質",
+      "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+      "summary": "Anthropic 工程團隊分享如何用自動化的「chaos loop」在數十億次請求中揪出 60 個伺服器錯誤，提供可借鏡的上線前壓力測試技巧。",
+      "source": "anthropic",
+      "tags": [
+        "testing",
+        "reliability",
+        "engineering"
+      ],
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+      "category": "technique",
+      "title": "Claude Code 團隊如何看待「驗證」",
+      "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+      "summary": "說明 Claude Code 團隊內部驗證 AI 寫出程式碼正確性的方法論，對想建立自己驗證流程的開發團隊有參考價值。",
+      "source": "anthropic",
+      "tags": [
+        "verification",
+        "testing",
+        "best-practice"
+      ],
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "gh:vaibhav-space/my-ai-coding-workflow",
+      "category": "technique",
+      "title": "my-ai-coding-workflow：CLAUDE.md + 三階段審查流程",
+      "url": "https://github.com/vaibhav-space/my-ai-coding-workflow",
+      "summary": "一套以全域 CLAUDE.md 規則為核心、搭配計畫、批判、diff 審查三階段流程的個人 AI 協作工作法，適合想提高 AI 產出程式碼可信度的開發者。",
+      "source": "github",
+      "tags": [
+        "claude-md",
+        "workflow",
+        "code-review"
+      ],
+      "stars": 341,
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "gh:zebbern/claude-code-guide",
+      "category": "technique",
+      "title": "Claude Code Guide：一頁式新手到進階參考手冊",
+      "url": "https://github.com/zebbern/claude-code-guide",
+      "summary": "涵蓋安裝、指令、MCP、hooks 與 subagents 的單頁 Claude Code 參考指南，適合從新手到進階使用者查閱。",
+      "source": "github",
+      "tags": [
+        "guide",
+        "reference",
+        "cli"
+      ],
+      "stars": 4719,
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "gh:nestjs/agent-skills",
+      "category": "skill",
+      "title": "NestJS 官方 Agent Skills",
+      "url": "https://github.com/nestjs/agent-skills",
+      "summary": "NestJS 官方推出的 Agent Skill，教導 Claude Code 等編碼代理依照最新 API 正確建構 NestJS 應用程式，涵蓋建置、驗證、資料持久化與測試。",
+      "source": "github",
+      "tags": [
+        "nestjs",
+        "skill",
+        "official"
+      ],
+      "stars": 155,
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "gh:mankidev/antialgorithm",
+      "category": "skill",
+      "title": "antialgorithm：跳脫平庸選擇的創意 Agent Skill",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "summary": "引導模型捨棄第一個最平庸的創意選項（命名、故事、UI 等），並記錄每次的創意手法避免重複，適合用 AI 做創作但嫌成果太制式的使用者。",
+      "source": "github",
+      "tags": [
+        "creativity",
+        "skill",
+        "design"
+      ],
+      "stars": 767,
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "gh:juneyaooo/rea-toon",
+      "category": "skill",
+      "title": "rea-toon：短劇拆解學習 Agent Skill",
+      "url": "https://github.com/JuneYaooo/rea-toon",
+      "summary": "讓 Claude Code 等 agent 拆解動畫、真人或 AI 生成短劇，產出劇本與分鏡研究頁面，適合想學習短劇創作技巧的創作者。",
+      "source": "github",
+      "tags": [
+        "skill",
+        "video",
+        "content-creation"
+      ],
+      "stars": 310,
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "gh:jimliu/open-artifact",
+      "category": "tool",
+      "title": "Open Artifact：本機可編輯的 Agent 產出物工具",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "summary": "讓編碼 agent（含 Claude Code plugin）產出可在本機開啟、編輯與留言的簡報、UI 設計、白板、試算表等檔案，適合想要更進階輸出格式的開發者。",
+      "source": "github",
+      "tags": [
+        "artifact",
+        "local-tool",
+        "agent-agnostic"
+      ],
+      "stars": 431,
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "gh:claynicholson/copper-kicad-mcp",
+      "category": "mcp",
+      "title": "Copper：KiCad PCB 設計 MCP Server",
+      "url": "https://github.com/claynicholson/copper-kicad-mcp",
+      "summary": "讓 AI 助理透過 MCP 操作 KiCad 10，處理電路圖、PCB 佈局繞線、設計規則檢查與產出可下單製造檔案，適合硬體工程師。",
+      "source": "github",
+      "tags": [
+        "mcp",
+        "kicad",
+        "hardware"
+      ],
+      "stars": 123,
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
+    },
+    {
+      "id": "gh:slackapi/slack-skills-plugin",
+      "category": "plugin",
+      "title": "Slack Skills Plugin：為 Claude Code 加入 Slack MCP 與技能",
+      "url": "https://github.com/slackapi/slack-skills-plugin",
+      "summary": "Slack 官方推出的 plugin，透過 Slack MCP Server 與開發者技能讓 Claude Code、Codex、Cursor 等工具直接存取與操作 Slack，適合在 Slack 中開發機器人或整合的團隊。",
+      "source": "github",
+      "tags": [
+        "slack",
+        "plugin",
+        "mcp"
+      ],
+      "stars": 172,
+      "added": "2026-11-23",
+      "last_seen": "2026-11-23"
     }
   ]
 }
