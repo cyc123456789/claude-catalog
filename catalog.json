@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-26",
   "entries": [
     {
       "id": "gh:anthropics/skills",
@@ -6092,6 +6092,342 @@
       "stars": 172,
       "added": "2026-11-23",
       "last_seen": "2026-11-23"
+    },
+    {
+      "id": "gh:ccarter01011/traxagent-claude-plugin",
+      "category": "plugin",
+      "title": "ccarter01011/traxagent-claude-plugin",
+      "url": "https://github.com/ccarter01011/traxagent-claude-plugin",
+      "summary": "唯讀 MCP 外掛，讓 Claude 回答團隊上月在各家 AI 服務花了多少錢、該先砍哪裡，適合要控管 AI 支出的工程主管。",
+      "source": "github",
+      "tags": [
+        "cost-tracking",
+        "mcp",
+        "claude-code-plugin"
+      ],
+      "stars": 173,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:chipfighter/lodestar",
+      "category": "plugin",
+      "title": "chipfighter/lodestar",
+      "url": "https://github.com/chipfighter/lodestar",
+      "summary": "讓每個 Claude Code session 開場先選要載入哪組 skills，避免無關技能塞滿上下文，適合技能庫龐大的重度使用者。",
+      "source": "github",
+      "tags": [
+        "skills",
+        "context-management",
+        "claude-code-plugin"
+      ],
+      "stars": 87,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:5m0k3/cache-maxxing",
+      "category": "plugin",
+      "title": "5m0k3/cache-maxxing",
+      "url": "https://github.com/5m0k3/cache-maxxing",
+      "summary": "在狀態列顯示 Claude prompt cache 何時過期、下一句話要花多少錢，幫重度使用者抓準時機省成本。",
+      "source": "github",
+      "tags": [
+        "prompt-cache",
+        "cost",
+        "claude-code-plugin"
+      ],
+      "stars": 90,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:pierridotite/mobile-agent-testers",
+      "category": "plugin",
+      "title": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "summary": "Claude Code 外掛，在 GitHub 免費 runner 上並行跑 20 個 AI 角色人設測試手機 App，適合行動端團隊做自動化測試。",
+      "source": "github",
+      "tags": [
+        "mobile-testing",
+        "ci",
+        "claude-code-plugin"
+      ],
+      "stars": 2485,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:keli-wen/cospan",
+      "category": "mcp",
+      "title": "keli-wen/cospan",
+      "url": "https://github.com/keli-wen/cospan",
+      "summary": "提供非同步委派協定與 MCP 伺服器，讓 Claude Code 與其他編碼代理人互相分派、互相審查任務，適合同時用多個 agent harness 的團隊。",
+      "source": "github",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "orchestration"
+      ],
+      "stars": 76,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:krispuckett/rounds",
+      "category": "mcp",
+      "title": "krispuckett/rounds",
+      "url": "https://github.com/krispuckett/rounds",
+      "summary": "本地 MCP 工具，把同時開的多個 Claude Code session 產出收進同一張可留言畫布，方便追蹤多工進度。",
+      "source": "github",
+      "tags": [
+        "mcp",
+        "canvas",
+        "multi-session"
+      ],
+      "stars": 131,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:thoughtsinc/dreamsy",
+      "category": "mcp",
+      "title": "thoughtsinc/dreamsy",
+      "url": "https://github.com/thoughtsinc/dreamsy",
+      "summary": "內建 dreamsy-mcp，可用 claude mcp add 接進 Claude Code，描述一款 2D/2.5D 遊戲後代理人就用小型引擎建出來讓你直接玩。",
+      "source": "github",
+      "tags": [
+        "mcp",
+        "game-engine",
+        "game-dev"
+      ],
+      "stars": 105,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:erkamyaman/rust-anything",
+      "category": "tool",
+      "title": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "summary": "先錄下原程式行為，再讓編碼代理人逐段改寫成 Rust 並用錄到的行為驗證每一段，適合想安全做語言遷移的團隊。",
+      "source": "github",
+      "tags": [
+        "rust",
+        "migration",
+        "verification",
+        "coding-agent"
+      ],
+      "stars": 10093,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:el4cteo/fast-anything",
+      "category": "tool",
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "summary": "剖析應用程式找出真正拖慢效能的熱點函式，只讓代理人把那一小段改寫成 Rust 提速，不必整個專案搬家。",
+      "source": "github",
+      "tags": [
+        "performance",
+        "rust",
+        "profiling",
+        "coding-agent"
+      ],
+      "stars": 4197,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:erkamyaman/safe-anything",
+      "category": "tool",
+      "title": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "summary": "一行指令掃出 XSS、SQL injection、外洩密鑰與 AI 代理設定本身的風險，每項發現都附行號與修法，適合合併前做安全自檢。",
+      "source": "github",
+      "tags": [
+        "security-scanner",
+        "vulnerability",
+        "secrets"
+      ],
+      "stars": 779,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:qianyiai/kurocat",
+      "category": "tool",
+      "title": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "summary": "輕量 Rust/Tauri 打造、內建 MCP 的桌面置頂打字貓，隨 AI 編程狀態動作，適合想讓長時間 coding session 更有陪伴感的使用者。",
+      "source": "github",
+      "tags": [
+        "desktop-companion",
+        "mcp",
+        "tauri"
+      ],
+      "stars": 1326,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:tammo1007/alyn",
+      "category": "tool",
+      "title": "tammo1007/alyn",
+      "url": "https://github.com/tammo1007/alyn",
+      "summary": "CLI、MCP 伺服器與技能市集三合一，依實際使用情況每週重新排名最好用的 AI skills，方便快速找到並安裝適合的技能。",
+      "source": "github",
+      "tags": [
+        "skill-discovery",
+        "cli",
+        "mcp"
+      ],
+      "stars": 124,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:sybil-solutions/skill-distill",
+      "category": "skill",
+      "title": "sybil-solutions/skill-distill",
+      "url": "https://github.com/sybil-solutions/skill-distill",
+      "summary": "把一次成功的 Claude Code session 蒸餾成開源模型也能照做的技能，並反覆修正直到開源模型複製出同樣品質，適合想用便宜模型複製高品質流程的團隊。",
+      "source": "github",
+      "tags": [
+        "skill-authoring",
+        "distillation",
+        "open-weight-models"
+      ],
+      "stars": 888,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:danielwh2/sprite-stacking",
+      "category": "skill",
+      "title": "danielwh2/sprite-stacking",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "summary": "Agent skill，輸入四張像素畫角度圖即可自動堆疊生成可 360 度旋轉的偽 3D 素材，適合獨立遊戲美術工作流程。",
+      "source": "github",
+      "tags": [
+        "pixel-art",
+        "game-dev",
+        "agent-skill"
+      ],
+      "stars": 1026,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:pritamux/gridlines",
+      "category": "skill",
+      "title": "pritamux/gridlines",
+      "url": "https://github.com/pritamux/gridlines",
+      "summary": "在介面上畫出對齊參考線、找出沒對齊的元件並自動修正間距，適合前端開發者做介面對齊收尾。",
+      "source": "github",
+      "tags": [
+        "ui-alignment",
+        "frontend",
+        "agent-skill"
+      ],
+      "stars": 245,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:uxpilot-ai/frontend-design-skill",
+      "category": "skill",
+      "title": "uxpilot-ai/frontend-design-skill",
+      "url": "https://github.com/uxpilot-ai/frontend-design-skill",
+      "summary": "送出程式碼摘要到 UX Pilot 生成可編輯設計稿，代理人再依你選定的畫面用專案自己的元件實作，適合想先出設計稿再動工的前端團隊。",
+      "source": "github",
+      "tags": [
+        "ui-design",
+        "frontend",
+        "agent-skill"
+      ],
+      "stars": 196,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:moh4696/inkworks-skill",
+      "category": "skill",
+      "title": "Moh4696/inkworks-skill",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "summary": "讓代理人把「這東西怎麼運作」畫成工程圖紙風格的互動 3D 走查頁面，適合要做產品或技術說明文件的團隊。",
+      "source": "github",
+      "tags": [
+        "explainer",
+        "3d",
+        "documentation"
+      ],
+      "stars": 420,
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.331",
+      "category": "official",
+      "title": "Claude Code 2.1.331：Code Mode 擴大支援 Bedrock／Vertex／Foundry",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.331",
+      "summary": "實驗性 Code Mode 不再侷限於直連 API，終端機 session 用 Amazon Bedrock、Google Cloud Agent Platform、Microsoft Foundry 時也能使用，外掛並新增 optionalDependencies 讓使用者自行安裝或移除附屬元件。",
+      "source": "anthropic",
+      "tags": [
+        "claude-code",
+        "code-mode",
+        "changelog"
+      ],
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.332",
+      "category": "official",
+      "title": "Claude Code 2.1.332：MCP 伺服器可直接提供 skills（beta）",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.332",
+      "summary": "MCP 伺服器現在能直接對外提供 skills，以「伺服器:技能名」顯示在 / 選單；新增 PreSkillShellCommand hook，可在技能或指令要跑內嵌 shell 指令前攔截並拒絕執行。",
+      "source": "anthropic",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "skills",
+        "hooks"
+      ],
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "category": "technique",
+      "title": "Migrating our Messages API to Rust",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "summary": "Anthropic 分享在服務不中斷下把承載 Claude 主要流量的 Messages API 從 Python 改寫成 Rust 的方法：讓代理人大量寫程式碼後，拿正式環境的真實輸出互相比對當驗證器，每請求 CPU 降約 70%，適合想用 AI 做大型系統遷移的工程團隊。",
+      "source": "anthropic",
+      "tags": [
+        "engineering-blog",
+        "rust",
+        "migration",
+        "verification"
+      ],
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
+    },
+    {
+      "id": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+      "category": "technique",
+      "title": "Building Strong Safety Evaluations",
+      "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+      "summary": "借鏡心理學再現性危機的改革經驗，說明安全評測容易被鑽漏洞、難以複現，建議先定義清楚要測的構念、用人類判斷驗證評分者並回報不確定性，適合負責模型評測或安全團隊參考。",
+      "source": "anthropic",
+      "tags": [
+        "safety",
+        "evaluation",
+        "methodology"
+      ],
+      "added": "2026-11-26",
+      "last_seen": "2026-11-26"
     }
   ]
 }
