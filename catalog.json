@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "entries": [
     {
       "id": "gh:anthropics/skills",
@@ -6153,9 +6153,9 @@
         "ci",
         "claude-code-plugin"
       ],
-      "stars": 2485,
+      "stars": 2930,
       "added": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "gh:keli-wen/cospan",
@@ -6428,6 +6428,70 @@
       ],
       "added": "2026-11-26",
       "last_seen": "2026-11-26"
+    },
+    {
+      "id": "gh:shifulegend/claude-ready",
+      "category": "skill",
+      "title": "shifulegend/claude-ready",
+      "url": "https://github.com/shifulegend/claude-ready",
+      "summary": "一鍵 /claude-ready skill，自動稽核專案並建立精簡的 CLAUDE.md、規則與 hooks 設定，適合想快速把新專案接上 Claude Code 的人。",
+      "source": "github",
+      "tags": [
+        "setup",
+        "claude-md",
+        "skill"
+      ],
+      "stars": 114,
+      "added": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "gh:emirborovac/phone-connector-for-claude",
+      "category": "skill",
+      "title": "Emirborovac/phone-connector-for-claude",
+      "url": "https://github.com/Emirborovac/phone-connector-for-claude",
+      "summary": "讓 Claude 操作一支跑在你電腦上的 Android 模擬器或實機手機，適合想讓 Claude 代為操作 App 的使用者。",
+      "source": "github",
+      "tags": [
+        "android",
+        "automation",
+        "claude-code-plugin"
+      ],
+      "stars": 89,
+      "added": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "gh:stillhunter/stillhunter",
+      "category": "plugin",
+      "title": "stillhunter/stillhunter",
+      "url": "https://github.com/stillhunter/stillhunter",
+      "summary": "Claude Code 外掛，在真實瀏覽器中像 QA 工程師一樣測試網頁改動、只回報能重現兩次的 bug，適合想自動抓 UI 回歸的前端團隊。",
+      "source": "github",
+      "tags": [
+        "qa",
+        "browser-testing",
+        "claude-code-plugin"
+      ],
+      "stars": 73,
+      "added": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "gh:heyvhuang/copybook-skills",
+      "category": "plugin",
+      "title": "Heyvhuang/copybook-skills",
+      "url": "https://github.com/Heyvhuang/copybook-skills",
+      "summary": "集合上百條文案與介面技巧的 Claude Code 與 Codex 共用外掛，適合想讓 AI 寫出更精簡文案與介面的團隊。",
+      "source": "github",
+      "tags": [
+        "copywriting",
+        "ui",
+        "claude-code-plugin"
+      ],
+      "stars": 141,
+      "added": "2026-11-30",
+      "last_seen": "2026-11-30"
     }
   ]
 }
