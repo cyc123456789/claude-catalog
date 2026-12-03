@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "entries": [
     {
       "id": "gh:anthropics/skills",
@@ -6251,9 +6251,9 @@
         "vulnerability",
         "secrets"
       ],
-      "stars": 779,
+      "stars": 988,
       "added": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "gh:qianyiai/kurocat",
@@ -6299,9 +6299,9 @@
         "distillation",
         "open-weight-models"
       ],
-      "stars": 888,
+      "stars": 1147,
       "added": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "gh:danielwh2/sprite-stacking",
@@ -6315,9 +6315,9 @@
         "game-dev",
         "agent-skill"
       ],
-      "stars": 1026,
+      "stars": 1425,
       "added": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "gh:pritamux/gridlines",
@@ -6347,9 +6347,9 @@
         "frontend",
         "agent-skill"
       ],
-      "stars": 196,
+      "stars": 210,
       "added": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "gh:moh4696/inkworks-skill",
@@ -6492,6 +6492,282 @@
       "stars": 141,
       "added": "2026-11-30",
       "last_seen": "2026-11-30"
+    },
+    {
+      "id": "gh:marycache/tsuzuri",
+      "category": "skill",
+      "title": "MaryCache/tsuzuri",
+      "url": "https://github.com/MaryCache/tsuzuri",
+      "summary": "讓 Claude Code、Codex 等 AI 編碼代理逐句撰寫與校閱日文文章的技能與檢視工具，適合用 AI 產出日文內容的創作者。",
+      "source": "github",
+      "tags": [
+        "japanese-writing",
+        "claude-code-skill"
+      ],
+      "stars": 181,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:obra/superpowers",
+      "category": "skill",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "一套代理技能框架與軟體開發方法論，為 Claude Code 等編碼代理提供結構化技能庫與開發流程，適合想系統化管理 Skills 的團隊。",
+      "source": "github",
+      "tags": [
+        "skill-framework",
+        "methodology"
+      ],
+      "stars": 332137,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:trailofbits/skills",
+      "category": "skill",
+      "title": "trailofbits/skills",
+      "url": "https://github.com/trailofbits/skills",
+      "summary": "知名資安公司 Trail of Bits 釋出的安全研究、漏洞偵測與稽核流程技能包，適合要用 Claude Code 做安全審查的工程師。",
+      "source": "github",
+      "tags": [
+        "security",
+        "audit",
+        "claude-code-skill"
+      ],
+      "stars": 8629,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:automazeio/ccpm",
+      "category": "skill",
+      "title": "automazeio/ccpm",
+      "url": "https://github.com/automazeio/ccpm",
+      "summary": "用 GitHub Issues 與 Git worktree 讓多個代理並行協作的專案管理技能系統，適合需要多代理協調開發進度的團隊。",
+      "source": "github",
+      "tags": [
+        "project-management",
+        "multi-agent"
+      ],
+      "stars": 8480,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:eust-w/open-robotics-plugin",
+      "category": "plugin",
+      "title": "eust-w/open-robotics-plugin",
+      "url": "https://github.com/eust-w/open-robotics-plugin",
+      "summary": "給 Claude Code、Antigravity 等編碼代理用的機器人技能包，涵蓋 MuJoCo 模擬、感知、規劃與 sim2real 部署，適合機器人開發者。",
+      "source": "github",
+      "tags": [
+        "robotics",
+        "mujoco",
+        "claude-code-plugin"
+      ],
+      "stars": 274,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:proroblox43/roblox-devkit-ai",
+      "category": "plugin",
+      "title": "PROROBLOX43/roblox-devkit-ai",
+      "url": "https://github.com/PROROBLOX43/roblox-devkit-ai",
+      "summary": "開源 Claude Code 外掛，內建 19 個技能、15 個代理與 Luau 安全防護掛鉤，協助用標準做法開發 Roblox 遊戲。",
+      "source": "github",
+      "tags": [
+        "roblox",
+        "game-dev",
+        "claude-code-plugin"
+      ],
+      "stars": 826,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:superclaude-org/superclaude_framework",
+      "category": "plugin",
+      "title": "SuperClaude-Org/SuperClaude_Framework",
+      "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+      "summary": "為 Claude Code 擴充專用指令與工作流程的設定框架，社群中廣泛使用的強化套件，適合想客製化代理行為的使用者。",
+      "source": "github",
+      "tags": [
+        "framework",
+        "commands"
+      ],
+      "stars": 23982,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:rich627/whatsapp-claude-plugin",
+      "category": "plugin",
+      "title": "Rich627/whatsapp-claude-plugin",
+      "url": "https://github.com/Rich627/whatsapp-claude-plugin",
+      "summary": "讓 Claude Code 透過 WhatsApp 頻道直接操作、支援語音轉文字的外掛，適合想用手機訊息遠端下指令給 AI 代理的使用者。",
+      "source": "github",
+      "tags": [
+        "whatsapp",
+        "remote-control",
+        "claude-code-plugin"
+      ],
+      "stars": 132,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:xintu1314/screenbench",
+      "category": "mcp",
+      "title": "xintu1314/screenbench",
+      "url": "https://github.com/xintu1314/screenbench",
+      "summary": "提供多畫面 UI 設計系統與本機 MCP 視覺化工作台，讓 Claude Code 等代理產生風格一致的多頁面介面，避免千篇一律的 AI 樣板畫面。",
+      "source": "github",
+      "tags": [
+        "design",
+        "ui",
+        "mcp-server"
+      ],
+      "stars": 203,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:roampal-ai/roampal-core",
+      "category": "mcp",
+      "title": "roampal-ai/roampal-core",
+      "url": "https://github.com/roampal-ai/roampal-core",
+      "summary": "以結果為導向的持久記憶 MCP 伺服器，讓 Claude Code、OpenCode 等代理記住過去專案中真正有效的作法，適合需要跨 session 記憶的長期專案。",
+      "source": "github",
+      "tags": [
+        "memory",
+        "mcp-server"
+      ],
+      "stars": 53,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:ccusage/ccusage",
+      "category": "tool",
+      "title": "ccusage/ccusage",
+      "url": "https://github.com/ccusage/ccusage",
+      "summary": "一行 npx 指令即可分析 Claude Code 的用量與花費，是社群最常被推薦的用量追蹤工具，適合想掌握 token 開銷的使用者。",
+      "source": "github",
+      "tags": [
+        "usage",
+        "cost-tracking"
+      ],
+      "stars": 19720,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:sirmalloc/ccstatusline",
+      "category": "tool",
+      "title": "sirmalloc/ccstatusline",
+      "url": "https://github.com/sirmalloc/ccstatusline",
+      "summary": "高度可自訂、支援 powerline 樣式的 Claude Code 狀態列美化工具，適合想讓終端機介面更漂亮好讀的使用者。",
+      "source": "github",
+      "tags": [
+        "statusline",
+        "terminal"
+      ],
+      "stars": 13729,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:nvidia/skillspector",
+      "category": "tool",
+      "title": "NVIDIA/SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "summary": "NVIDIA 推出的 AI agent skill 安全掃描工具，偵測 SKILL.md 中的漏洞與惡意樣式，適合在安裝第三方技能前先做安全檢查的團隊。",
+      "source": "github",
+      "tags": [
+        "security",
+        "skill-scanner"
+      ],
+      "stars": 28680,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:piebald-ai/tweakcc",
+      "category": "tool",
+      "title": "Piebald-AI/tweakcc",
+      "url": "https://github.com/Piebald-AI/tweakcc",
+      "summary": "用來客製化 Claude Code 系統提示、建立自訂工具集與輸入樣式高亮的設定工具，適合想深度調整 Claude Code 外觀與行為的進階使用者。",
+      "source": "github",
+      "tags": [
+        "customization",
+        "system-prompt"
+      ],
+      "stars": 2625,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:siteboon/claudecodeui",
+      "category": "tool",
+      "title": "siteboon/claudecodeui",
+      "url": "https://github.com/siteboon/claudecodeui",
+      "summary": "讓 Claude Code、OpenCode、Codex 等 CLI 代理能在手機與網頁上操作的圖形介面，適合想離開終端機、用瀏覽器管理代理工作的使用者。",
+      "source": "github",
+      "tags": [
+        "mobile",
+        "web-ui"
+      ],
+      "stars": 14891,
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.333",
+      "category": "official",
+      "title": "Claude Code 2.1.333：REVIEW.md 支援根目錄規則、Workflow 可單獨停止執行中的 agent",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.333",
+      "summary": "/code-review 本機審查開始套用預設分支根目錄的 REVIEW.md 規則；Workflow 工具新增可讓其中一個執行中的 agent 停止、不影響其他 agent 繼續跑的功能。",
+      "source": "anthropic",
+      "tags": [
+        "claude-code",
+        "code-review",
+        "workflow",
+        "changelog"
+      ],
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.334",
+      "category": "official",
+      "title": "Claude Code 2.1.334：/code-review 支援資料夾層級 REVIEW.md，/model 新增搜尋框",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.334",
+      "summary": "/code-review 本機審查現在也會套用上層資料夾的 REVIEW.md 規則；/model 選單在超過 25 個模型時新增搜尋框，可用名稱或 ID 篩選切換。",
+      "source": "anthropic",
+      "tags": [
+        "claude-code",
+        "code-review",
+        "changelog"
+      ],
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.335",
+      "category": "official",
+      "title": "Claude Code 2.1.335：新增 claude mcp add --web 與 /claude-api harness-audit",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.335",
+      "summary": "新增 claude mcp add --web 指令，可從終端機直接把遠端 MCP 伺服器加為 claude.ai 連接器；新增 /claude-api harness-audit，能找出為舊模型寫的代理框架程式碼（迴圈限制、子代理、上下文管理等）並提出修正建議。",
+      "source": "anthropic",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "changelog"
+      ],
+      "added": "2026-12-03",
+      "last_seen": "2026-12-03"
     }
   ]
 }
