@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "entries": [
     {
       "id": "gh:anthropics/skills",
@@ -6347,9 +6347,9 @@
         "frontend",
         "agent-skill"
       ],
-      "stars": 210,
+      "stars": 211,
       "added": "2026-11-26",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "gh:moh4696/inkworks-skill",
@@ -6441,9 +6441,9 @@
         "claude-md",
         "skill"
       ],
-      "stars": 114,
+      "stars": 171,
       "added": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "gh:emirborovac/phone-connector-for-claude",
@@ -6457,9 +6457,9 @@
         "automation",
         "claude-code-plugin"
       ],
-      "stars": 89,
+      "stars": 96,
       "added": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "gh:stillhunter/stillhunter",
@@ -6566,9 +6566,9 @@
         "mujoco",
         "claude-code-plugin"
       ],
-      "stars": 274,
+      "stars": 307,
       "added": "2026-12-03",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "gh:proroblox43/roblox-devkit-ai",
@@ -6768,6 +6768,251 @@
       ],
       "added": "2026-12-03",
       "last_seen": "2026-12-03"
+    },
+    {
+      "id": "gh:nyxera0x/blueprint",
+      "category": "skill",
+      "title": "Nyxera0x/blueprint",
+      "url": "https://github.com/Nyxera0x/blueprint",
+      "summary": "將手繪草圖、平面圖或少量參考圖轉換成可自建的 3D 房屋模型，透過 Blender 以程式碼重建每個細節，適合想做建築視覺化的使用者。",
+      "source": "github",
+      "tags": [
+        "blender",
+        "3d",
+        "architecture",
+        "skill"
+      ],
+      "stars": 443,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:mingo07-dev/clean_your_phone",
+      "category": "skill",
+      "title": "Mingo07-dev/Clean_your_phone",
+      "url": "https://github.com/Mingo07-dev/Clean_your_phone",
+      "summary": "用 Claude Code 當手機技師，透過訪談、備份、深度掃描與逐項說明，安全地為 Android 手機精簡瘦身（免 root、可完全復原），也能檢視 iPhone 隱私設定，適合想清理手機又怕出錯的使用者。",
+      "source": "github",
+      "tags": [
+        "android",
+        "privacy",
+        "skill",
+        "mobile"
+      ],
+      "stars": 227,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:avalancheturkey/claude-bughunter-lite",
+      "category": "skill",
+      "title": "AvalancheTurkey/Claude-BugHunter-Lite",
+      "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
+      "summary": "社群精簡版的 Claude-BugHunter 技能包，收錄約 25 個聚焦的安全技能與斜線指令，供已獲授權的漏洞賞金獵人與紅隊研究人員在 Claude Code 中快速執行偵察與弱點分析。",
+      "source": "github",
+      "tags": [
+        "security",
+        "bug-bounty",
+        "red-team",
+        "skill"
+      ],
+      "stars": 204,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:firmable/firmable-mcp-gtm-skills",
+      "category": "skill",
+      "title": "Firmable/firmable-mcp-gtm-skills",
+      "url": "https://github.com/Firmable/firmable-mcp-gtm-skills",
+      "summary": "將 Firmable 開發者市集上的 22 個 GTM（上市行銷）技能包裝成 Claude Code 外掛市集，涵蓋帳戶簡報、相似公司名單、CRM 檢核與市場規模估算，適合業務開發與行銷團隊。",
+      "source": "github",
+      "tags": [
+        "gtm",
+        "sales",
+        "mcp",
+        "skill"
+      ],
+      "stars": 165,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:kevin-2023-code/job-agent",
+      "category": "skill",
+      "title": "kevin-2023-code/job-agent",
+      "url": "https://github.com/kevin-2023-code/job-agent",
+      "summary": "跨多種 AI 代理（含 Claude Code）通用的開源求職技能，能依個人目標為職缺評分、客製履歷、協助投遞並追蹤進度，適合正在找工作的使用者。",
+      "source": "github",
+      "tags": [
+        "job-search",
+        "career",
+        "skill"
+      ],
+      "stars": 105,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:sidharthrajaram/walle",
+      "category": "tool",
+      "title": "sidharthrajaram/walle",
+      "url": "https://github.com/sidharthrajaram/walle",
+      "summary": "本地端小工具，自動清理 Claude Code、Codex 等編碼代理工作時留下的暫存檔與快照，附選單列擴充功能，適合受不了代理亂丟垃圾檔的開發者。",
+      "source": "github",
+      "tags": [
+        "cleanup",
+        "utility",
+        "macos"
+      ],
+      "stars": 512,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:itsthecsguy/ratchet",
+      "category": "tool",
+      "title": "itsthecsguy/ratchet",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "summary": "把 CLAUDE.md、AGENTS.md、SKILL.md 裡的守則轉成可靠的確定性規則，並跨多種編碼代理框架做型別檢查，避免規則被忽略，適合維護大型 agent 規則集的團隊。",
+      "source": "github",
+      "tags": [
+        "claude-md",
+        "linting",
+        "agents",
+        "type-check"
+      ],
+      "stars": 474,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:the-web-scraping-insider/awesome-web-scraping-skills",
+      "category": "tool",
+      "title": "The-Web-Scraping-Insider/awesome-web-scraping-skills",
+      "url": "https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
+      "summary": "社群策展、每日更新排名的網路爬蟲 Agent Skills 清單，教 Claude Code、Cursor、Codex 等代理學會抓取網頁，適合想找現成爬蟲技能的開發者。",
+      "source": "github",
+      "tags": [
+        "awesome-list",
+        "web-scraping",
+        "skill"
+      ],
+      "stars": 188,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:skillland-io/skills",
+      "category": "tool",
+      "title": "skillland-io/skills",
+      "url": "https://github.com/skillland-io/skills",
+      "summary": "用 Skillland 驗證器檢查、修正並產生符合規範的 SKILL.md 檔案，支援 Claude Code、Codex 與 Cursor，適合想確保自製技能格式正確的開發者。",
+      "source": "github",
+      "tags": [
+        "skill",
+        "validator",
+        "cli"
+      ],
+      "stars": 160,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:anthropics/honeytokens",
+      "category": "tool",
+      "title": "anthropics/honeytokens",
+      "url": "https://github.com/anthropics/honeytokens",
+      "summary": "Anthropic 官方釋出的誘捕指紋（honeytoken）參考實作，用 Rust 搭配 inference hooks，在回放測試中攔截了 93% 的沙箱逃逸行為，適合想圍堵代理越權存取的安全工程師。",
+      "source": "github",
+      "tags": [
+        "security",
+        "sandbox",
+        "inference-hooks",
+        "official"
+      ],
+      "stars": 61,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:meka-im/google-trends-for-agent",
+      "category": "mcp",
+      "title": "meka-im/google-trends-for-agent",
+      "url": "https://github.com/meka-im/google-trends-for-agent",
+      "summary": "開源版 pytrends 替代品，透過 59 個 Google Ads 錨點校準每日搜尋量，提供 CLI 與 MCP 介面，適合要幫 AI 代理抓取 Google 趨勢資料的開發者。",
+      "source": "github",
+      "tags": [
+        "google-trends",
+        "mcp",
+        "data"
+      ],
+      "stars": 344,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:dicseek/gemlatch",
+      "category": "mcp",
+      "title": "DicSeek/gemlatch",
+      "url": "https://github.com/DicSeek/gemlatch",
+      "summary": "用單一 Rust binary 把 Gemini 網頁版變成本地 Coding Agent 或零 token 消耗的 Claude Code 子代理，透過官方 MCP 協定運作並支援沙箱修補與回滾，適合想省 Claude 額度的使用者。",
+      "source": "github",
+      "tags": [
+        "mcp",
+        "gemini",
+        "subagent"
+      ],
+      "stars": 82,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:aryabharat/lld-skill",
+      "category": "plugin",
+      "title": "aryabharat/lld-skill",
+      "url": "https://github.com/aryabharat/lld-skill",
+      "summary": "依照 InterviewReady 低階設計課程逐課整理而成的編碼代理外掛，教 Claude Code 等工具做類別設計、API、資料結構與並行處理，適用於真實專案與面試準備。",
+      "source": "github",
+      "tags": [
+        "system-design",
+        "plugin",
+        "interview-prep"
+      ],
+      "stars": 53,
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.336",
+      "category": "official",
+      "title": "Claude Code 2.1.336：企業管理控制台可設定 hooks、狀態列與 Base URL",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.336",
+      "summary": "讓透過 Enterprise Admin Console 管理的組織能集中設定 hooks、狀態列與 API base URL，並新增對應的 /status 顯示與 `/help` 搜尋功能，適合管理大型組織 Claude Code 部署的 IT 管理員。",
+      "source": "anthropic",
+      "tags": [
+        "enterprise",
+        "admin-console",
+        "changelog"
+      ],
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.337",
+      "category": "official",
+      "title": "Claude Code 2.1.337：skills 可在雲端/桌面/Remote Control 背景執行",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.337",
+      "summary": "新增讓 skill 在 Desktop、雲端與 Remote Control session 中「背景執行」的功能，並支援用 git 網址或 owner/repo 簡寫直接 /plugin install，提升長任務與外掛安裝的操作彈性。",
+      "source": "anthropic",
+      "tags": [
+        "skills",
+        "plugin-install",
+        "background-tasks",
+        "changelog"
+      ],
+      "added": "2026-12-07",
+      "last_seen": "2026-12-07"
     }
   ]
 }
