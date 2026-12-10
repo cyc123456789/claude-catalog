@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "entries": [
     {
       "id": "gh:anthropics/skills",
@@ -484,9 +484,9 @@
         "engineering-workflow",
         "code-quality"
       ],
-      "stars": 95732,
+      "stars": 123968,
       "added": "2026-07-20",
-      "last_seen": "2026-09-17"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:alirezarezvani/claude-skills",
@@ -2428,9 +2428,9 @@
         "agent-skills",
         "workflow"
       ],
-      "stars": 260969,
+      "stars": 320777,
       "added": "2026-09-17",
-      "last_seen": "2026-09-17"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:farion1231/cc-switch",
@@ -2444,9 +2444,9 @@
         "multi-agent",
         "provider-management"
       ],
-      "stars": 133381,
+      "stars": 160355,
       "added": "2026-09-17",
-      "last_seen": "2026-09-17"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:graphify-labs/graphify",
@@ -2460,9 +2460,9 @@
         "code-analysis",
         "agent-skills"
       ],
-      "stars": 118977,
+      "stars": 159463,
       "added": "2026-09-17",
-      "last_seen": "2026-09-17"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:panniantong/agent-reach",
@@ -2476,9 +2476,9 @@
         "cli",
         "research"
       ],
-      "stars": 82754,
+      "stars": 119322,
       "added": "2026-09-17",
-      "last_seen": "2026-09-17"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:juliusbrussee/caveman",
@@ -2492,9 +2492,9 @@
         "cost-optimization",
         "proxy"
       ],
-      "stars": 106212,
+      "stars": 126013,
       "added": "2026-09-17",
-      "last_seen": "2026-09-17"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "https://code.claude.com/docs/en/whats-new/2026-w35",
@@ -4586,9 +4586,9 @@
         "mcp",
         "context"
       ],
-      "stars": 115327,
+      "stars": 122484,
       "added": "2026-11-09",
-      "last_seen": "2026-11-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:juneyaooo/rea-video",
@@ -4731,9 +4731,9 @@
         "seo",
         "copywriting"
       ],
-      "stars": 59386,
+      "stars": 65613,
       "added": "2026-11-09",
-      "last_seen": "2026-11-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:sickn33/agentic-awesome-skills",
@@ -5130,9 +5130,9 @@
         "job-search",
         "plugin"
       ],
-      "stars": 82179,
+      "stars": 87808,
       "added": "2026-11-12",
-      "last_seen": "2026-11-12"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:patch-gg/pixelfx",
@@ -6441,9 +6441,9 @@
         "claude-md",
         "skill"
       ],
-      "stars": 171,
+      "stars": 176,
       "added": "2026-11-30",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:emirborovac/phone-connector-for-claude",
@@ -6582,9 +6582,9 @@
         "game-dev",
         "claude-code-plugin"
       ],
-      "stars": 826,
+      "stars": 54,
       "added": "2026-12-03",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:superclaude-org/superclaude_framework",
@@ -6629,9 +6629,9 @@
         "ui",
         "mcp-server"
       ],
-      "stars": 203,
+      "stars": 348,
       "added": "2026-12-03",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:roampal-ai/roampal-core",
@@ -6816,9 +6816,9 @@
         "red-team",
         "skill"
       ],
-      "stars": 204,
+      "stars": 199,
       "added": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:firmable/firmable-mcp-gtm-skills",
@@ -6865,9 +6865,9 @@
         "utility",
         "macos"
       ],
-      "stars": 512,
+      "stars": 588,
       "added": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:itsthecsguy/ratchet",
@@ -6882,9 +6882,9 @@
         "agents",
         "type-check"
       ],
-      "stars": 474,
+      "stars": 508,
       "added": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:the-web-scraping-insider/awesome-web-scraping-skills",
@@ -6963,9 +6963,9 @@
         "gemini",
         "subagent"
       ],
-      "stars": 82,
+      "stars": 204,
       "added": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "gh:aryabharat/lld-skill",
@@ -7013,6 +7013,267 @@
       ],
       "added": "2026-12-07",
       "last_seen": "2026-12-07"
+    },
+    {
+      "id": "gh:drcintas/quantum-safe",
+      "category": "skill",
+      "title": "quantum-safe",
+      "url": "https://github.com/DrCintas/quantum-safe",
+      "summary": "一個 Agent Skill，能掃描程式碼庫並將加密機制遷移到後量子密碼學（ML-KEM、ML-DSA 等 FIPS 203/204/205 標準），適合需要因應量子威脅升級安全性的開發者。",
+      "source": "github",
+      "tags": [
+        "agent-skills",
+        "post-quantum",
+        "cryptography",
+        "security"
+      ],
+      "stars": 313,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:mitchstares/drawio-design",
+      "category": "skill",
+      "title": "drawio-design",
+      "url": "https://github.com/MitchStares/drawio-design",
+      "summary": "Agent Skill，讓 Claude Code 等編碼代理繪製可編輯的 draw.io 架構圖，支援 52 種圖表類型與品牌風格設定，適合需要產出技術文件圖示的團隊。",
+      "source": "github",
+      "tags": [
+        "agent-skills",
+        "diagrams",
+        "drawio",
+        "architecture"
+      ],
+      "stars": 264,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:jamesdimachkie/make-the-film",
+      "category": "skill",
+      "title": "make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "summary": "僅 57 行的 Agent Skill，讓編碼代理用程式碼生成短片與動態影像（自製渲染器、合成音效、零外部影片框架），適合想用 Claude Code 做創意動畫的使用者。",
+      "source": "github",
+      "tags": [
+        "agent-skills",
+        "creative-coding",
+        "video-generation"
+      ],
+      "stars": 771,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:leonxlnx/taste-skill",
+      "category": "skill",
+      "title": "taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "summary": "給編碼代理「審美品味」的 Agent Skill，整合美術指導原則、參考圖片與瀏覽器檢視，協助改善 AI 產出網頁與介面設計的視覺品質。",
+      "source": "github",
+      "tags": [
+        "agent-skills",
+        "design",
+        "ui-design"
+      ],
+      "stars": 127933,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:jaksenc/icon-design",
+      "category": "skill",
+      "title": "icon-design",
+      "url": "https://github.com/Jaksenc/icon-design",
+      "summary": "單一 Agent Skill，讓 Claude Code、Codex、Cursor 比對現有圖示風格、修正走位、審查 SVG 資料夾或從零繪製新圖示集，適合產品團隊快速統一 App 圖示風格。",
+      "source": "github",
+      "tags": [
+        "agent-skills",
+        "icon-design",
+        "svg",
+        "design-systems"
+      ],
+      "stars": 196,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:el4cteo/rust-blender-mcp",
+      "category": "mcp",
+      "title": "rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "summary": "用 Rust 重寫的 Blender MCP 伺服器，工具呼叫速度大幅提升，適合需要讓 Claude 直接操控 Blender 進行 3D 建模與渲染的使用者。",
+      "source": "github",
+      "tags": [
+        "mcp",
+        "blender",
+        "3d",
+        "rust"
+      ],
+      "stars": 1207,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:connectchats/connectchats",
+      "category": "mcp",
+      "title": "ConnectChats",
+      "url": "https://github.com/ConnectChats/ConnectChats",
+      "summary": "開源 MCP 伺服器，把 WhatsApp、Telegram、Signal、Slack 等聊天紀錄接進 Claude、ChatGPT 或 Gemini，讓 AI 能搜尋與摘要你的對話歷史。",
+      "source": "github",
+      "tags": [
+        "mcp",
+        "messaging",
+        "search"
+      ],
+      "stars": 194,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:garrytan/gstack",
+      "category": "tool",
+      "title": "gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "summary": "由 Y Combinator 總裁 Garry Tan 開發的工具，在 Claude Code／Codex 中提供 /review、/qa、/gstack-ship 等斜線指令角色，自動抓出程式碼中的阻斷性錯誤並產出帶證據的 PR。",
+      "source": "github",
+      "tags": [
+        "code-review",
+        "slash-commands",
+        "pr-automation"
+      ],
+      "stars": 143356,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:headroomlabs-ai/headroom",
+      "category": "tool",
+      "title": "headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "summary": "上下文壓縮層工具，在工具輸出、日誌、檔案與 RAG 片段送進模型前先行壓縮，同時保留關鍵錯誤訊息逐字不變，協助減少 Claude 等代理的 token 消耗。",
+      "source": "github",
+      "tags": [
+        "context-engineering",
+        "compression",
+        "token-optimization"
+      ],
+      "stars": 81836,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:rtk-ai/rtk",
+      "category": "tool",
+      "title": "rtk (Rust Token Killer)",
+      "url": "https://github.com/rtk-ai/rtk",
+      "summary": "用 Rust 寫的 CLI 代理工具，安裝後可攔截常見開發指令輸出並壓縮，號稱能減少 60–90% 的 LLM token 消耗，適合長時間使用 Claude Code 的重度使用者。",
+      "source": "github",
+      "tags": [
+        "token-optimization",
+        "cli",
+        "cost-reduction"
+      ],
+      "stars": 89413,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:pingdotgg/t3code",
+      "category": "tool",
+      "title": "T3 Code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "summary": "開源的編碼代理控制平台，可從手機或任何裝置遠端操控並核准 Claude Code、Codex 等代理執行的指令，適合想要行動裝置管理多個 agent session 的開發者。",
+      "source": "github",
+      "tags": [
+        "remote-control",
+        "mobile",
+        "agent-orchestration"
+      ],
+      "stars": 95665,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:egonex-ai/understand-anything",
+      "category": "tool",
+      "title": "Understand Anything",
+      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "summary": "把程式碼庫、知識庫或文件轉換成可互動探索與提問的知識圖譜工具，相容 Claude Code、Codex、Cursor 等多種編碼代理，適合需要快速理解陌生大型程式碼庫的開發者。",
+      "source": "github",
+      "tags": [
+        "knowledge-graph",
+        "codebase-analysis",
+        "developer-tools"
+      ],
+      "stars": 96094,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:aels/redcat",
+      "category": "plugin",
+      "title": "RedCat",
+      "url": "https://github.com/aels/redcat",
+      "summary": "假設驅動的紅隊滲透測試外掛，讓 AI 代理像真人測試員一樣以「觀察→假設→驗證」流程進行授權滲透測試，並用可機器檢查的紀錄確保測試過程誠實可信，僅限合法授權的安全測試使用。",
+      "source": "github",
+      "tags": [
+        "security",
+        "pentest",
+        "red-team",
+        "authorized-testing"
+      ],
+      "stars": 224,
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.339",
+      "category": "official",
+      "title": "Claude Code 2.1.339：Haiku 5.5 納入 /model，Code Mode 支援 Remote Control／background／fork",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.339",
+      "summary": "新增 Haiku 5.5 至 Bedrock、Vertex、Foundry 的 /model 選單，並將 Remote Control、/background、/fork 功能帶入實驗性的 Code Mode，擴大背景與遠端操作彈性。",
+      "source": "anthropic",
+      "tags": [
+        "changelog",
+        "model",
+        "code-mode",
+        "remote-control"
+      ],
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.340",
+      "category": "official",
+      "title": "Claude Code 2.1.340：新增 lockedEffortLevel 供企業鎖定 effort 等級",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.340",
+      "summary": "在受管設定新增 lockedEffortLevel，讓企業管理員統一鎖定組織的 effort 等級；同時變更多項權限提示行為，例如 accept edits 模式下執行 mv 前會先詢問。",
+      "source": "anthropic",
+      "tags": [
+        "changelog",
+        "managed-settings",
+        "effort",
+        "enterprise"
+      ],
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2.1.341",
+      "category": "official",
+      "title": "Claude Code 2.1.341：新增 customHeadersHelper 供閘道注入短期權杖",
+      "url": "https://code.claude.com/docs/en/changelog#2.1.341",
+      "summary": "新增 customHeadersHelper 設定，讓企業可透過自訂指令替模型請求加上 HTTP headers（例如短期權杖），同時變更沙盒指令預設不再讀取已儲存的 SSH／雲端登入資訊，加強安全性。",
+      "source": "anthropic",
+      "tags": [
+        "changelog",
+        "gateway",
+        "sandbox",
+        "security"
+      ],
+      "added": "2026-12-10",
+      "last_seen": "2026-12-10"
     }
   ]
 }
