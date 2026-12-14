@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "entries": [
     {
       "id": "gh:anthropics/skills",
@@ -6582,9 +6582,9 @@
         "game-dev",
         "claude-code-plugin"
       ],
-      "stars": 54,
+      "stars": 56,
       "added": "2026-12-03",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "gh:superclaude-org/superclaude_framework",
@@ -6674,9 +6674,9 @@
         "statusline",
         "terminal"
       ],
-      "stars": 13729,
+      "stars": 13785,
       "added": "2026-12-03",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "gh:nvidia/skillspector",
@@ -7093,9 +7093,9 @@
         "svg",
         "design-systems"
       ],
-      "stars": 196,
+      "stars": 781,
       "added": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "gh:el4cteo/rust-blender-mcp",
@@ -7110,9 +7110,9 @@
         "3d",
         "rust"
       ],
-      "stars": 1207,
+      "stars": 1469,
       "added": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "gh:connectchats/connectchats",
@@ -7126,9 +7126,9 @@
         "messaging",
         "search"
       ],
-      "stars": 194,
+      "stars": 287,
       "added": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "gh:garrytan/gstack",
@@ -7274,6 +7274,224 @@
       ],
       "added": "2026-12-10",
       "last_seen": "2026-12-10"
+    },
+    {
+      "id": "gh:papapitufo/atlas",
+      "category": "plugin",
+      "title": "Atlas",
+      "url": "https://github.com/papapitufo/atlas",
+      "summary": "把程式碼庫畫成可互動、可逐層下鑽的方塊地圖，含資料表與外部服務依賴並追蹤近期變更，適合想視覺化理解並審查 repo 的開發者。",
+      "source": "github",
+      "tags": [
+        "claude-code-plugin",
+        "codebase-visualization",
+        "diagram"
+      ],
+      "stars": 822,
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "gh:tronghieu/agent-skills",
+      "category": "skill",
+      "title": "Agent Skills for Knowledge Work",
+      "url": "https://github.com/tronghieu/agent-skills",
+      "summary": "一組方法論導向的 skill 合輯，協助決策、專案管理、證據分析與文件產出等非寫程式的知識工作，適合創辦人、PM、分析師與研究者。",
+      "source": "github",
+      "tags": [
+        "skill",
+        "knowledge-work",
+        "productivity"
+      ],
+      "stars": 137,
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "gh:k-dense-ai/scientific-agent-skills",
+      "category": "skill",
+      "title": "Claude Scientific Skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "summary": "涵蓋科學與工程領域的 agent skill 合輯，適合研究人員與工程師用 Claude 處理科研分析與技術工作。",
+      "source": "github",
+      "tags": [
+        "skill",
+        "science",
+        "research"
+      ],
+      "stars": 60550,
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "gh:slopus/happy",
+      "category": "tool",
+      "title": "Happy Coder",
+      "url": "https://github.com/slopus/happy",
+      "summary": "讓你用手機遠端查看、操控並接手 Claude Code 工作階段的替代用戶端，適合想離開電腦也能盯著 agent 進度的開發者。",
+      "source": "github",
+      "tags": [
+        "tool",
+        "mobile-client",
+        "remote-control"
+      ],
+      "stars": 25075,
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "gh:sawyerhood/dev-browser",
+      "category": "tool",
+      "title": "Dev Browser",
+      "url": "https://github.com/SawyerHood/dev-browser",
+      "summary": "讓 coding agent 用簡短 JavaScript 腳本持續操控同一個 Chrome 分頁的 CLI 工具，不必每次重啟瀏覽器，適合需要重複瀏覽器自動化驗證的開發流程。",
+      "source": "github",
+      "tags": [
+        "tool",
+        "browser-automation",
+        "testing"
+      ],
+      "stars": 6777,
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "gh:haleclipse/ccometixline",
+      "category": "tool",
+      "title": "CCometixLine",
+      "url": "https://github.com/Haleclipse/CCometixLine",
+      "summary": "用 Rust 寫的 Claude Code 狀態列，顯示模型、git 狀態、context 用量與速率限制節奏，並附完整設定介面，適合想要輕量又資訊豐富狀態列的使用者。",
+      "source": "github",
+      "tags": [
+        "tool",
+        "statusline",
+        "rust"
+      ],
+      "stars": 3589,
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "gh:clipy-recorder/claude-code-screen-recorder",
+      "category": "tool",
+      "title": "Claude Code Screen Recorder",
+      "url": "https://github.com/clipy-recorder/claude-code-screen-recorder",
+      "summary": "讓你直接錄螢幕加口述說明給 Claude Code 看，取代打字描述問題，自動產生逐字稿、關鍵畫面與截圖，適合回報 bug 或示範 UI 流程的開發者。",
+      "source": "github",
+      "tags": [
+        "tool",
+        "screen-recording",
+        "debugging"
+      ],
+      "stars": 438,
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "gh:piebald-ai/claude-code-system-prompts",
+      "category": "technique",
+      "title": "Claude Code System Prompts",
+      "url": "https://github.com/Piebald-AI/claude-code-system-prompts",
+      "summary": "收錄並追蹤各版本 Claude Code 系統提示詞的專案，適合想了解 Claude Code 內部運作或做提示工程研究的開發者。",
+      "source": "github",
+      "tags": [
+        "technique",
+        "system-prompt",
+        "reverse-engineering"
+      ],
+      "stars": 13329,
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "gh:vila-lab/dive-into-claude-code",
+      "category": "technique",
+      "title": "Dive into Claude Code",
+      "url": "https://github.com/VILA-Lab/Dive-into-Claude-Code",
+      "summary": "對 Claude Code 原始碼做架構層級的深入分析，涵蓋 agent loop、權限安全層與記憶機制，並比較其他 agent 系統，適合想打造自己 agent 的開發者與研究者。",
+      "source": "github",
+      "tags": [
+        "technique",
+        "architecture",
+        "research"
+      ],
+      "stars": 2284,
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21346",
+      "category": "official",
+      "title": "Claude Code 2.1.346：sandbox.allowNewRepositories",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21346",
+      "summary": "新增 sandbox.allowNewRepositories 設定，讓 macOS 沙箱內的指令可以複製或建立新的 git repo，適合在沙箱模式下仍需操作多個 repo 的開發者。",
+      "source": "anthropic",
+      "tags": [
+        "official",
+        "sandbox",
+        "macos"
+      ],
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21345",
+      "category": "official",
+      "title": "Claude Code 2.1.345：/workflows 可從中斷處續跑",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21345",
+      "summary": "/workflows 介面新增按 p 鍵即可從失敗或中斷處續跑 workflow 的功能，省去重新執行整條 pipeline 的時間。",
+      "source": "anthropic",
+      "tags": [
+        "official",
+        "workflows"
+      ],
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21341",
+      "category": "official",
+      "title": "Claude Code 2.1.341：customHeadersHelper",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21341",
+      "summary": "新增 customHeadersHelper 設定，可用自訂指令替每次模型請求加上 HTTP header，方便串接需要短期 token 的自架 gateway。",
+      "source": "anthropic",
+      "tags": [
+        "official",
+        "configuration",
+        "enterprise"
+      ],
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21339",
+      "category": "official",
+      "title": "Claude Code 2.1.339：/model 新增 Haiku 5.5",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21339",
+      "summary": "Bedrock、Vertex、Foundry 上的 /model 選單新增 Haiku 5.5，讓用這些雲端供應商的使用者也能選用新模型。",
+      "source": "anthropic",
+      "tags": [
+        "official",
+        "model",
+        "haiku"
+      ],
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21337",
+      "category": "official",
+      "title": "Claude Code 2.1.337：Skill 可「在背景執行」",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21337",
+      "summary": "新增「Run in background」功能，可在 Desktop、雲端與 Remote Control session 中背景執行 skill（第三方模型供應商除外），適合跑長時間任務又不想卡住介面的使用者。",
+      "source": "anthropic",
+      "tags": [
+        "official",
+        "skills",
+        "background"
+      ],
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
     }
   ]
 }
