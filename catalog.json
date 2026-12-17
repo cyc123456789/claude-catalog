@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "entries": [
     {
       "id": "gh:anthropics/skills",
@@ -7492,6 +7492,341 @@
       ],
       "added": "2026-12-14",
       "last_seen": "2026-12-14"
+    },
+    {
+      "id": "gh:smtg-ai/claude-squad",
+      "category": "tool",
+      "title": "smtg-ai/claude-squad",
+      "url": "https://github.com/smtg-ai/claude-squad",
+      "summary": "在終端機中同時管理多個 Claude Code、Codex、Gemini CLI 等編碼代理的工作階段，各自獨立 git 工作區，方便平行處理多項任務後再審查合併。",
+      "source": "github",
+      "tags": [
+        "tool",
+        "multi-agent",
+        "tmux",
+        "session-manager",
+        "terminal"
+      ],
+      "stars": 8993,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:nizos/probity",
+      "category": "tool",
+      "title": "nizos/probity",
+      "url": "https://github.com/nizos/probity",
+      "summary": "攔截並檢查 Claude Code、Codex 等代理的每一次檔案寫入與指令執行，強制遵守測試驅動開發或自訂規則，違規就擋下並說明原因。",
+      "source": "github",
+      "tags": [
+        "tool",
+        "hooks",
+        "tdd",
+        "guardrails",
+        "testing"
+      ],
+      "stars": 264,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:owloops/claude-powerline",
+      "category": "tool",
+      "title": "owloops/claude-powerline",
+      "url": "https://github.com/owloops/claude-powerline",
+      "summary": "為 Claude Code 打造的 vim 風格狀態列工具，即時顯示用量、費用與 Git 狀態，並可透過外掛市集一鍵安裝多種主題。",
+      "source": "github",
+      "tags": [
+        "tool",
+        "statusline",
+        "cli",
+        "usage-tracking"
+      ],
+      "stars": 1190,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:nvlabs/nanolize",
+      "category": "tool",
+      "title": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "summary": "NVIDIA 研究團隊發布的工具，讓 Claude Code 等代理把臃腫的程式庫重寫成精簡的「奈米版」，可減少四到九成程式碼量，並以凍結測試驗證行為不變。",
+      "source": "github",
+      "tags": [
+        "tool",
+        "nvidia",
+        "code-refactoring",
+        "research",
+        "agent-harness"
+      ],
+      "stars": 1447,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:sherwinvishesh/clara",
+      "category": "tool",
+      "title": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "summary": "把專案看板直接放進程式庫的 Markdown 檔案裡，讓人與 Claude Code 等代理透過 MCP 共用同一份任務清單、各自在獨立 git worktree 完成工作後提交審查。",
+      "source": "github",
+      "tags": [
+        "tool",
+        "project-management",
+        "mcp",
+        "markdown",
+        "git-worktree"
+      ],
+      "stars": 1059,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:agnogad/ohmyrust",
+      "category": "skill",
+      "title": "agnogad/ohmyrust",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "summary": "給 Rust 專案用的 AI 代理技能與零依賴 CLI 工具組，提供建置快取、嚴格 Clippy 規則與移植驗證，防止代理寫出偷懶或危險的程式碼。",
+      "source": "github",
+      "tags": [
+        "skill",
+        "rust",
+        "linting",
+        "ci",
+        "agent-guardrail"
+      ],
+      "stars": 562,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:antonbabenko/terraform-skill",
+      "category": "skill",
+      "title": "antonbabenko/terraform-skill",
+      "url": "https://github.com/antonbabenko/terraform-skill",
+      "summary": "由知名 Terraform 開發者打造的最佳實踐技能，教 Claude Code 等代理撰寫測試、模組化基礎設施程式碼並設定 CI/CD，適合維運與平台工程師使用。",
+      "source": "github",
+      "tags": [
+        "skill",
+        "terraform",
+        "opentofu",
+        "infrastructure",
+        "iac"
+      ],
+      "stars": 2542,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:justin-sky/experience-engine-skill",
+      "category": "skill",
+      "title": "Justin-sky/experience-engine-skill",
+      "url": "https://github.com/Justin-sky/experience-engine-skill",
+      "summary": "依據《體驗引擎》遊戲設計理論打造的技能包，把 Claude Code 等代理變成有系統思考能力的遊戲設計總監，適合獨立遊戲開發者使用。",
+      "source": "github",
+      "tags": [
+        "skill",
+        "game-design",
+        "agent-skill"
+      ],
+      "stars": 229,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:tielixir/blender-anything",
+      "category": "skill",
+      "title": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "summary": "用手機拍攝實際場景的影片，讓代理先量測再建模，把場景依真實比例還原成 Blender 檔案，適合需要快速建場景的 3D 創作者。",
+      "source": "github",
+      "tags": [
+        "skill",
+        "blender",
+        "3d",
+        "photogrammetry"
+      ],
+      "stars": 538,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:daugf2527/maiyulao-cad",
+      "category": "mcp",
+      "title": "daugf2527/maiyulao-cad",
+      "url": "https://github.com/daugf2527/maiyulao-cad",
+      "summary": "純 Rust 打造、免安裝 AutoCAD 的 DWG/DXF 檢視與算量 MCP 伺服器，讓 Claude Code 等代理能繪圖、改圖、抓假尺寸並產生向量 PDF，適合工程製圖審查。",
+      "source": "github",
+      "tags": [
+        "mcp",
+        "cad",
+        "dwg-dxf",
+        "rust",
+        "engineering"
+      ],
+      "stars": 397,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:belluxx/sharp-search",
+      "category": "mcp",
+      "title": "Belluxx/sharp-search",
+      "url": "https://github.com/Belluxx/sharp-search",
+      "summary": "輕量級網頁搜尋與擷取 MCP 伺服器，標榜能繞過多數反爬蟲機制又不需瀏覽器或 API 金鑰，實測效能優於多款同類 MCP 服務。",
+      "source": "github",
+      "tags": [
+        "mcp",
+        "web-search",
+        "scraping"
+      ],
+      "stars": 1102,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:sresarehumantoo/artex-cc",
+      "category": "mcp",
+      "title": "SREsAreHumanToo/ARTEX-CC",
+      "url": "https://github.com/SREsAreHumanToo/ARTEX-CC",
+      "summary": "把滲透測試框架 ARTEX 的七十多項功能包裝成 MCP 工具，讓 Claude Code 用既有訂閱額度直接執行滲透測試，不需額外 LLM API 金鑰。",
+      "source": "github",
+      "tags": [
+        "mcp",
+        "pentest",
+        "security",
+        "go"
+      ],
+      "stars": 622,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:yildizdikme/ai-savepoint",
+      "category": "plugin",
+      "title": "YildizDikme/ai-savepoint",
+      "url": "https://github.com/YildizDikme/ai-savepoint",
+      "summary": "Claude Code 外掛搭配桌面應用，自動記住每個專案上次談到哪，新對話一開始就接得上進度，也能把 Codex 的對話無縫交接給 Claude。",
+      "source": "github",
+      "tags": [
+        "plugin",
+        "session-continuity",
+        "desktop-app",
+        "codex"
+      ],
+      "stars": 57,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "gh:zoefix/claude-manager",
+      "category": "plugin",
+      "title": "zoefix/claude-manager",
+      "url": "https://github.com/zoefix/claude-manager",
+      "summary": "讓一台電腦同時登入並隔離執行多個 Claude Code 帳號，各自在獨立沙箱中擁有自己的網路出口與資料夾，避免帳號間互相干擾。",
+      "source": "github",
+      "tags": [
+        "plugin",
+        "multi-account",
+        "sandbox",
+        "macos",
+        "windows"
+      ],
+      "stars": 197,
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21347",
+      "category": "official",
+      "title": "Claude Code 2.1.347：/eval-builder 測試 code review 改動成效",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21347",
+      "summary": "新增 /eval-builder（公測），可針對團隊過去的 PR 測試 /code-review 設定或 REVIEW.md 修改是否真的改善審查效果，適合想量化驗證 code review 規則調整的團隊。",
+      "source": "anthropic",
+      "tags": [
+        "official",
+        "code-review",
+        "eval"
+      ],
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21348",
+      "category": "official",
+      "title": "Claude Code 2.1.348：UserPromptSubmit hook 可讀取附加的圖片/文件",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21348",
+      "summary": "UserPromptSubmit hook 的輸入新增 attachments 欄位，會附上這次提示所附的圖片與文件（含每張圖片的檔案路徑），方便寫 hook 的開發者依附件內容做額外處理或稽核。",
+      "source": "anthropic",
+      "tags": [
+        "official",
+        "hooks",
+        "plugins"
+      ],
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21349",
+      "category": "official",
+      "title": "Claude Code 2.1.349：訂閱 MCP 伺服器事件（公測）",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21349",
+      "summary": "Pro/Max/Ultra 方案新增訂閱 MCP 伺服器事件的公測功能，讓 MCP 伺服器能主動推送更新給 Claude，而不是只能被動回應呼叫，適合開發需要即時通知的 MCP 整合的工程師。",
+      "source": "anthropic",
+      "tags": [
+        "official",
+        "mcp",
+        "beta"
+      ],
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21352",
+      "category": "official",
+      "title": "Claude Code 2.1.352：/code-review --stack 堆疊分支審查",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21352",
+      "summary": "新增 /code-review --stack，可一次審查目前分支與其堆疊的所有上游分支，並依分支分類列出發現，搭配 --comment 會把各分支的意見分別送到對應 PR，適合採用 stacked PR 工作流程的團隊。",
+      "source": "anthropic",
+      "tags": [
+        "official",
+        "code-review",
+        "workflow"
+      ],
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+      "category": "technique",
+      "title": "Agent Harness Design: 3 Patterns for Harnessing Claude's Intelligence",
+      "url": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+      "summary": "Anthropic 提出三個 agent harness 設計原則：盡量用 Claude 已熟悉的基礎工具組合技能、讓 Claude 自行管理工具呼叫與記憶並隨模型升級移除過時鷹架、以及把高風險操作包成專屬型別化工具以便稽核把關，適合正在開發 Claude Code 外掛或 agent 架構的工程師。",
+      "source": "anthropic",
+      "tags": [
+        "harness-design",
+        "agent-architecture",
+        "plugins"
+      ],
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "category": "technique",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "summary": "Anthropic 提供導入 AI-native 開發流程的實戰步驟：先確認團隊已每週用 Claude Code 等前提條件，訂出一個速度指標與一個品質指標，找出流程中等待最久的瓶頸先用單一團隊修正，並在把 AI 審查員自動化前先以「影子模式」測試，適合準備規模化導入 Claude Code 的工程主管。",
+      "source": "anthropic",
+      "tags": [
+        "sdlc",
+        "rollout",
+        "code-review",
+        "management"
+      ],
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
     }
   ]
 }
